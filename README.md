@@ -81,18 +81,3 @@ Make sure the backend is running first.
    - Open the Admin dashboard.
    - See platform stats: total users, trainers, programs, messages, completed goals.
 
-## How to Explain This Project in an Interview
-
-You can describe it like this (in your own words):
-
-> "For the Lernevo assignment, I implemented a mini wellness platform on the MERN stack. I focused on clean backend architecture and a thin, functional frontend that demonstrates all the core flows they requested."
-
-Then briefly walk through:
-
-- Why you chose MERN (familiar, fast to prototype, matches Node + Mongo from spec).
-- How you modelled data: users, programs, user_programs, goals, messages.
-- How you secured APIs with JWT and role-based middleware.
-- How the UI lets each role (USER, TRAINER, ADMIN) see only what they should.
-- What you would improve with more time (real trainer-client mapping, validations, richer UI, tests, API docs).
-
-This shows you understand both the requirements and the engineering trade-offs.
